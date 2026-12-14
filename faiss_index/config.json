@@ -2,6 +2,6 @@
   "model_name": "intfloat/multilingual-e5-base",
   "dim": 768,
   "metric": "ip",
-  "n_vectors": 31589,
-  "n_chunks": 31589
+  "n_vectors": 31632,
+  "n_chunks": 31632
 }
